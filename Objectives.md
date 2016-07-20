@@ -23,7 +23,7 @@ Ultimately, link service criticality level to service funding to develop insight
 3. Manage both financial and survey data in Excel to: 
     - compile survey results
     - clean data
-    - create alphanumeric and score matrices by service, fort, and total
+    - create alphanumeric and score matrices by service, fort, and overall
     - analyze distribution of scoring across demographics
     - calculate criticality levels/criticality percentages/score averages for all services
     - analyze distribution of individual respondents' service ratings to correct for potential bias
