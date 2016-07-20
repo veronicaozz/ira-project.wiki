@@ -14,6 +14,7 @@ Provide ASA-IE&E with an analytical overview of the direct and indirect linkages
 - Perform CUFR analysis to determine Amy Program Elements (APEs) that are under-funded based on Headquarters Department of the Army (HQDA) critical requirements.
 
 *End Goal:*
+
 Ultimately, link service criticality level to service funding to develop insights on where to divest in low priority services and invest in critical services during future POM planning. This can be achieved through a comparison of II PEG funding/requirements to assess high/low priority installation services that support unit readiness which have been under-funded in the past.
 
 ### Programming Aspects:
