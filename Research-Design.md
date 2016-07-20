@@ -10,9 +10,22 @@ Interruptibility and replaceability given equal initial weight in determining th
 
 Ratings for interruptibility and and replaceability were assigned to two matrices: a 5x5 alpha-numeric matrix with unique alpha-numeric values in each of the cells (Appendix 1.3), and a 5x5 criticality score matrix whose values ranged from 2 (a score of 5,5 -- the lowest possible criticality rating for a service) to 10 (a score of 1,1 -- the highest possible criticality rating for a service) (Appendix 1.4). We primarily used the alpha-numeric matrix throughout our Excel work and the criticality score matrix when manipulating data either in R or Python.
 
-#### **Q:** Why use alpha-numeric values instead of numbers?
+**Q:** Why use alpha-numeric values instead of numbers?
 **A:** An alpha matrix was used to assign each respondent’s score to a unique alphanumeric value; while using a summation of scores (i.e. 2 when the response is 1,1) has been employed historically, we approached the analysis with the goal to conserve as much information as possible instead of condensing responses at an early stage. It’s always possible to, from there, condense to a 9x1 (summation scoring) matrix or 4x1 matrix (critical levels) for readability in proportions. Allows us to combine on multiple levels (respondent, fort, total – 3 separate levels of matrices).
 
 Using alphanumeric values allow us to calculate the true weights of interruptibility and replaceability by comparing across the matrix’s principal diagonal. Additionally, we are able to assign criticality effectively to the most extreme responses, i.e. high criticality to values in the top-left corner (1,1 – 2,2 scores) and non-criticality to those in the bottom-right corner (4,4 – 5,5 scores). 
 
 We believe this alpha matrix gives a fair distribution of the risk severity levels, with critical and low levels having the same number of values (4) and any response with a response of 1 retaining at least a significant level of risk severity.
+
+### Assumptions Made:
+**With regards to collected survey data.**
+- U.S. Army unit leader interviews are representative of intent.
+- Assuming supportive participation and usage of scoring guidelines with data call.
+- Data collection from unit leader interviews will be completed within the necessary timeline to inform development of Courses of Action (COAs)/recommendations.
+- Sufficient cross-walk can be conducted to establish a linked hierarchy of ISS-Reporting Organization Code (ROC)-Army Program Element (APE)-Military Decision Package (MDEP).
+
+### Limitations:
+**With regards to collected survey data.**
+- Quality of data received from organizations.
+- Not all questions were answered.
+- Possibility for bias within responses.
