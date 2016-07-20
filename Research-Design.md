@@ -1,4 +1,4 @@
-## Research Design
+## Methodology
 
 Data collected upon traveling to four locations (Fort Bragg, Fort Eustis, Fort Campbell, and Fort Hood) to collect data from U.S. Army senior leaders on how various installation services impact and enable unit readiness. At each location, enlisted and non-enlisted officers were gathered in a classroom setting before introducing a survey.
 
