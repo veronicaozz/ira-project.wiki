@@ -1,0 +1,7 @@
+## Description of Participants
+This research study was conducted on a group of 58 total U.S. Army unit leaders. At each of the three military locations, the number of respondents varied: 12 at Fort Eustis, 23 at Fort Bragg, 23 at Fort Campbell. The data resulted in the representation of 20.7% TRADOC and 79.3% FORSCOM. 44.8% of those interviewed were enlisted and 55.2% were officers. Officer rankings ranged from 2LT to MAJ; of the officers, 56.3% were 1LT and 21.9% were CPT. Enlisted rankings ranged from CPL/SPC to MSG/1SG; of the enlisted, 38.5% were SFC and 26.9% were SSG. 15.8% of respondents lived on-base.
+
+There were 51 males and 7 females. 60.3% of respondents self-identified as White, 15.5% Hispanic, 10.3% Black, 3.4% Asian, 3.4% Pacific Islander, and 1.7% Native American – the races of the remaining 5.2% were not disclosed. The majority of respondents had either 0 (31.0%) or 1 (27.6%) dependents; 13.8% had 2 dependents, 12.1% had 3 dependents, and 13.8% had 4 or more dependents. 37.9% of respondents were between the ages of 21 and 27, 36.2% were between 28 and 34, and 25.9% were age 35 and above.
+
+## Data Cleaning
+Not all ISSs were given a rating, due to skipping the ISS by mistake or for lack of familiarity with the given service; any blank responses for installation service ratings were given the value ‘NA’. There were a total of 14 blank responses: 2 for Bragg, 9 for Campbell, 3 for Eustis. This was the same methodology utilized for any missing demographic information, particularly race and number of dependents.
