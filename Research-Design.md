@@ -18,14 +18,14 @@ Using alphanumeric values allow us to calculate the true weights of interruptibi
 We believe this alpha matrix gives a fair distribution of the risk severity levels, with critical and low levels having the same number of values (4) and any response with a response of 1 retaining at least a significant level of risk severity.
 
 ### Assumptions Made:
-**With regards to collected survey data.**
+*With regards to collected survey data.*
 - U.S. Army unit leader interviews are representative of intent.
 - Assuming supportive participation and usage of scoring guidelines with data call.
 - Data collection from unit leader interviews will be completed within the necessary timeline to inform development of Courses of Action (COAs)/recommendations.
 - Sufficient cross-walk can be conducted to establish a linked hierarchy of ISS-Reporting Organization Code (ROC)-Army Program Element (APE)-Military Decision Package (MDEP).
 
 ### Limitations:
-**With regards to collected survey data.**
+*With regards to collected survey data.*
 - Quality of data received from organizations.
 - Not all questions were answered.
 - Possibility for bias within responses.
