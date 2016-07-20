@@ -1,0 +1,18 @@
+## Research Design
+
+Data collected upon traveling to four locations (Fort Bragg, Fort Eustis, Fort Campbell, and Fort Hood) to collect data from U.S. Army senior leaders on how various installation services impact and enable unit readiness. At each location, enlisted and non-enlisted officers were gathered in a classroom setting before introducing a survey.
+
+Data was acquired by means of a comprehensive survey that listed seventy-one individual Installation Service Standards (ISS) and required participating Army senior leaders to answer two questions on a 5-point scale. ISSs were ranked based on the two criteria: Q1 Interruptibility, which indicated how long an installation service could be interrupted without adverse readiness impacts, and Q2 Replaceability, which indicated how difficult it would be to replace or replicate an installation service with another provider from any source. Demographic and unit-specific information about respondents was recorded via survey response, including rank, race, gender, age, number of dependents, housing location, MOS, current staff position, and time in current position. A blank version of the first page of the survey,  can be found in the appendix (1.1).
+
+Interruptibility and replaceability given equal initial weight in determining the overall rank of the service. To minimize subjectivity in scoring and the resulting impact to the data quality, each survey was prefaced with a cover sheet detailing the meanings of the 5-point scale with relation both to interruptibility and replaceability (Appendix 1.2). ISS rankings were assessed based on the Installation Service Dependency Index (ISDI), which categorizes four levels of funding priority. 
+
+## Score Assignment
+
+Ratings for interruptibility and and replaceability were assigned to two matrices: a 5x5 alpha-numeric matrix with unique alpha-numeric values in each of the cells (Appendix 1.3), and a 5x5 criticality score matrix whose values ranged from 2 (a score of 5,5 -- the lowest possible criticality rating for a service) to 10 (a score of 1,1 -- the highest possible criticality rating for a service) (Appendix 1.4). We primarily used the alpha-numeric matrix throughout our Excel work and the criticality score matrix when manipulating data either in R or Python.
+
+#### **Q:** Why use alpha-numeric values instead of numbers?
+**A:** An alpha matrix was used to assign each respondent’s score to a unique alphanumeric value; while using a summation of scores (i.e. 2 when the response is 1,1) has been employed historically, we approached the analysis with the goal to conserve as much information as possible instead of condensing responses at an early stage. It’s always possible to, from there, condense to a 9x1 (summation scoring) matrix or 4x1 matrix (critical levels) for readability in proportions. Allows us to combine on multiple levels (respondent, fort, total – 3 separate levels of matrices).
+
+Using alphanumeric values allow us to calculate the true weights of interruptibility and replaceability by comparing across the matrix’s principal diagonal. Additionally, we are able to assign criticality effectively to the most extreme responses, i.e. high criticality to values in the top-left corner (1,1 – 2,2 scores) and non-criticality to those in the bottom-right corner (4,4 – 5,5 scores). 
+
+We believe this alpha matrix gives a fair distribution of the risk severity levels, with critical and low levels having the same number of values (4) and any response with a response of 1 retaining at least a significant level of risk severity.
