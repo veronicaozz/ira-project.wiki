@@ -25,7 +25,7 @@ Based on top (most critical) 10 and bottom (least critical) 10, we were able to 
 
 Factors of interest: PQ (living on vs. off post, for services which have more benefit for those living on-base), Gender, Race (for EEO, since POC benefit from the service and non-POC do not), Rank, EO, Commands (MCOM, NETCOM, AMC), Installation Supported (FORSCOM, TRADOC, certain facilities may not be used on TRADOC, like MTCs).
 
-## Analysis of Participants’ Responses
+### Analysis of Participants’ Responses
 Look at distribution of rating responses for each respondent for each fort.
 - What percent of responses fall within each of the four risk severity levels?
 - What percent of responses are the same (i.e. 1,1) across all installation services?
