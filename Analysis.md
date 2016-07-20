@@ -24,3 +24,12 @@ Calculated what percent of a service’s ratings fell within the critical level 
 Based on top (most critical) 10 and bottom (least critical) 10, we were able to look at demographics/categories of the data to explain trends in service ratings. Without using R to create a model, we used Excel to do discrete analysis to find any variables (respondents’ demographics, type of installation, commands, etc.) that influenced the outcome of the risk severity level for services. With discrete analysis, we created hypotheses of what we thought would lead to bias within the responses – typically between groups that benefited from using the service more than others. Could only look at one variable at a time and examine the odds ratios/percentages.
 
 Factors of interest: PQ (living on vs. off post, for services which have more benefit for those living on-base), Gender, Race (for EEO, since POC benefit from the service and non-POC do not), Rank, EO, Commands (MCOM, NETCOM, AMC), Installation Supported (FORSCOM, TRADOC, certain facilities may not be used on TRADOC, like MTCs).
+
+## Analysis of Participants’ Responses
+Look at distribution of rating responses for each respondent for each fort.
+- What percent of responses fall within each of the four risk severity levels?
+- What percent of responses are the same (i.e. 1,1) across all installation services?
+- What the average score for ratings is for each respondent? (Using ‘summed scores’)
+List the most important and functional / important but broken / least important services in written commentary from each respondent’s survey. 
+- Use as support for non-funded services.
+- Create frequency graph for which services are mentioned in any of the categories.
