@@ -8,7 +8,9 @@ Interruptibility and replaceability given equal initial weight in determining th
 
 ## Score Assignment
 
-Ratings for interruptibility and and replaceability were assigned to two matrices: a 5x5 alphanumeric matrix with unique alpha-numeric values in each of the cells (Appendix 1.3), and a 5x5 criticality score matrix whose values ranged from 2 (a score of 5,5 -- the lowest possible criticality rating for a service) to 10 (a score of 1,1 -- the highest possible criticality rating for a service) (Appendix 1.4). We primarily used the alphanumeric matrix throughout our Excel work and the criticality score matrix when manipulating data either in R or Python. Both matrices have identical color-coding, ranging from red in top-left (high criticality) to orange (medium-high criticality) to yellow (medium-low criticality) to green in bottom-right (low criticality).
+Ratings for interruptibility and and replaceability were assigned to two matrices: a 5x5 alphanumeric matrix with unique alpha-numeric values in each of the cells (Appendix 1.3), and a 5x5 criticality score matrix whose values ranged from 2 (a score of 5,5 -- the lowest possible criticality rating for a service) to 10 (a score of 1,1 -- the highest possible criticality rating for a service) (Appendix 1.4). 
+
+We primarily used the alphanumeric matrix throughout our Excel work and the criticality score matrix when manipulating data either in R or Python. Both matrices have identical color-coding, ranging from red in top-left (high criticality) to orange (medium-high criticality) to yellow (medium-low criticality) to green in bottom-right (low criticality).
 
 > **Q:** Why use alpha-numeric values instead of numbers?
 
