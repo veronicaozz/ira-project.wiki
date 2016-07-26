@@ -1,0 +1,5 @@
+### Formula for Risk
+Risk = level of criticality + total amount of funding deficit (2010-2021). 
+
+### Graphic Representation
+Risk was deemed best understood through a bubble chart where the x-axis is the average critical level for the installation services and the y-axis is the total deficit in dollars. The number of years (or percent of the time) that a service was underfunded determined the size of each bubble (i.e. if a service was underfunded for 1 out of the 12 years, the size of the bubble would be 8.3% the size of a service with 12/12 years underfunded). This combines both the financial piece of the project (determining the level of funding and size of deficits for all installation services) with the survey input on the level of criticality each service has to overall mission readiness.
