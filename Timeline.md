@@ -41,15 +41,17 @@ Received Python 3.4 and R/Rstudio on July 8th.
 5. Created frequency plot of the distribution of responses for installation services as a bar plot (not a histogram!) with drop-down menu to select the service.
 6. Created buttons that displayed the percent of responses that were critical and non-critical for selected service.
 
-## July 16-31
+## July 16-27
 
 ### In Excel
 1. Received financial data from MAJ Boncich with the actual funding and required funding for the years 2010-2021 for all Army Program Elements (APEs) associated with any installation service.
+2. Updated .csv file feeding R Shiny app for the 'Financial Deficits' dynamic graphics (issforcritlevels.csv).
 
 ### In Python
-1. Wrote Python script to manipulate financial data and account for inconsistencies in the manual entry of actual and required funding for APEs. Accounted for eight possible scenarios of data entry to determine true deficits between funding given and funding required (D = F-R).
+1. Wrote Python script to manipulate financial data and account for inconsistencies in the manual entry of actual and required funding for APEs (deficit_match.csv). Accounted for eight possible scenarios of data entry to determine true deficits between funding given and funding required (D = F-R). Script both read entry data and wrote a new .csv file containing the corrected deficits (corrected.csv)
 
 ### In R/RStudio
 1. Created NavBar within 'Criticality Level' and 'Financial Deficits' pages for streamlined appearance.
-2. Created bar plot of corrected financial data to illustrate individual service's financial deficit from 2010-2021. Color-coded 2010-2016 in blue (completed) and 2017-2021 in magenta (projected).
-3. Added buttons for total deficit from 2010-2016 (completed) and projected deficit in 2017-2021 (projected).
+2. Created bar plot of corrected financial data to illustrate individual service's financial deficit from 2010-2021. Color-coded 2010-2016 in blue (completed) and 2017-2021 in magenta (projected) in 'Financial Deficits' page.
+3. Added buttons for total deficit from 2010-2016 (completed) and projected deficit in 2017-2021 (projected) to 'Financial Deficits' page.
+4. Created multi-series line graph with aggregate deficits for years 2010-2021, which allows users to view multiple services simultaneously in the 'Financial Deficits' page. 
