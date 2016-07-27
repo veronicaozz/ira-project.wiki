@@ -1,3 +1,4 @@
+# Completed
 ## June 15-30
 ### In Excel
 1. Input data for Fort Campbell (23 participants), Fort Bragg (23 participants), and Fort Eustis (12 participants).
@@ -55,3 +56,15 @@ Received Python 3.4 and R/Rstudio on July 8th.
 2. Created bar plot of corrected financial data to illustrate individual service's financial deficit from 2010-2021. Color-coded 2010-2016 in blue (completed) and 2017-2021 in magenta (projected) in 'Financial Deficits' page.
 3. Added buttons for total deficit from 2010-2016 (completed) and projected deficit in 2017-2021 (projected) to 'Financial Deficits' page.
 4. Created multi-series line graph with aggregate deficits for years 2010-2021, which allows users to view multiple services simultaneously in the 'Financial Deficits' page. 
+
+# Projected
+## July 27-August 5
+
+- FOCUS: Risk Representation, Soldier Commentary, Fort Hood Data Input
+- Write script that returns deficit/requirement ratios for all installation services (62).
+
+
+## Aug 8-12 (MAJ Boncich out of office):
+- For 'Methodology' page
+- For 'Raw Data' page
+- For 'Demographic Insights' page
