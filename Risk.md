@@ -12,3 +12,6 @@ Risk was deemed best understood through a bubble chart where the x-axis is the a
 Originally, we wanted the y-axis to be the ratio of deficit to required funding, as this would allow us to see the deficit as a percentage and better understand the impact of lack of funding for individual services. For example, a deficit of $3 million has less of an impact for a service that requires (and typically receives) $100 million in funding compared to a service that requires (and receives) $5 million in funding. A y-axis of total deficit would not necessarily allow us to see this kind of impact and the largest deficits would unquestionably be tied to services which had already traditionally received hundreds of millions in funding.
 
 However, with the differences in financial input particularly in the actual funding received columns, creating the ratio of deficit/requirement became problematic with zero-division errors and bias towards 1 (since the deficit = requirement or funding in several of the described cases).
+
+## Ratios
+An ISS ratio is the average deficit/requirement ratio for an installation service across all APEs for that service, per year (2010-2021).
