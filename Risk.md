@@ -14,4 +14,8 @@ Originally, we wanted the y-axis to be the ratio of deficit to required funding,
 However, with the differences in financial input particularly in the actual funding received columns, creating the ratio of deficit/requirement became problematic with zero-division errors and bias towards 1 (since the deficit = requirement or funding in several of the described cases).
 
 ## Ratios
+Average Ratio of D/R PER APE:
 An ISS ratio is the average deficit/requirement ratio for an installation service across all APEs for that service, per year (2010-2021). Means "On average across the APEs related to an installation service, the service is underfunded/overfunded by X% of its requirement."
+
+Ratio of D/R PER SERVICE:
+At the service level, ratio = sum(all deficits total over all APEs for that service)/sum(all requirements over all APEs for that service). Means "The service is underfunded/overfunded by X% of its requirement."
