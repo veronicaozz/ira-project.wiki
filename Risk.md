@@ -14,4 +14,4 @@ Originally, we wanted the y-axis to be the ratio of deficit to required funding,
 However, with the differences in financial input particularly in the actual funding received columns, creating the ratio of deficit/requirement became problematic with zero-division errors and bias towards 1 (since the deficit = requirement or funding in several of the described cases).
 
 ## Ratios
-An ISS ratio is the average deficit/requirement ratio for an installation service across all APEs for that service, per year (2010-2021).
+An ISS ratio is the average deficit/requirement ratio for an installation service across all APEs for that service, per year (2010-2021). Means "On average across the APEs related to an installation service, the service is underfunded/overfunded by X% of its requirement."
