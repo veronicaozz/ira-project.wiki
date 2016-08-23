@@ -73,3 +73,12 @@ Received Python 3.4 and R/Rstudio on July 8th.
 3. Created 'Demographics' page with 2 dynamic plots; first, a plot that allows you to look at the average scoring of services across all four fort locations (and compare to the overall average) and second, a plot that allows you to explore any 1 of 7 demographic groups to gain insights on specific services (Rank, Living On/Off Post, Gender, Race, Age, Number of Dependents, Enlisted vs. Officers).
 4. Worked on 'Key Insights' page, but did not have enough time to complete. Key insights would have shown: highest risk services (basically a zoomed-in version of the Risk Assessment plot), bar plots of deficits and deficit-requirement ratios for highest risk services, and bar plots of the under-funded services and over-funded services for each year (which will allow for a discussion of the reallocation of resources).
 5. Created dynamic checkboxes and drop-down selection menus to filter services by Command (IMCOM, NETCOM, AMC), by Readiness Impact Level (High, Moderately High, Moderate, Low), and by custom choice (all).
+6. Added features to 'Readiness Impact Levels/Individual': a commentary tabpanel to see both positive and negative comments from soldiers, a flexdashboard gauge plot that displays the average ISDI score for a service (color and bar are dynamic), a dynamic textbox that displays the service's description. Made changes to the distribution bar plot (to display 2-10 scores assigned to responses instead of 1,1-5,5 combinations of responses).
+7. Added features to 'Financial Deficits/Individual': plot of Funding, Requirement, Delta for given service and given year, info-boxes that reflect how the service ranks against other services in that given year, bar plot of service's overall funding for fiscal years 2010-2021, bar plot of service's overall requirements for fiscal years 2010-2021.
+8. Added 'Comparison of Funding and Requirements' page, which allows the user to see the rankings of services for a given year in a single plot for funding, requirements, and funding deltas. Annotation arrows allow for easy understanding of the year and where the service falls on the plot of all 71 services. 
+
+## Aug 17:
+### Final ARB Presentation of the Installation Readiness Analysis (IRA) Project to the Technical Director of the Center for Army Analysis and affiliated company.
+
+## Aug 23:
+### Presentation of Installation Readiness Analysis (IRA) Project to the Sponsor at the Pentagon.
