@@ -57,14 +57,18 @@ Received Python 3.4 and R/Rstudio on July 8th.
 3. Added buttons for total deficit from 2010-2016 (completed) and projected deficit in 2017-2021 (projected) to 'Financial Deficits' page.
 4. Created multi-series line graph with aggregate deficits for years 2010-2021, which allows users to view multiple services simultaneously in the 'Financial Deficits' page. 
 
-# Projected
 ## July 27-August 5
+### In RStudio/Python
+1. Created co-referencing graphs for risk representation -- a small graph that allows users to see the timeline of a certain service's risk level over a 12-year period and a larger graph which allows users to see all services' risk levels for a given year.
+2. Resolved issues with financial ePROBE data; there was some issue with the pivot tables, so we had to redo the process several times before getting the problem worked out (used pivot tables and VLOOKUP to wrangle the data).
+3. Wrote script that returned deficit/requirement ratios for all installation services.
+4. Formatted soldier commentary in new csv file and added in app section to view both Positive and Negative Commentary for any of the 71 installation services.
+5. Completed Fort Hood data input (61 questionnaires).
+6. Made modifications to script that returned the correct financial information for different lines of ePROBE data and updated all the csv input files to reflect the correct financials for all services.
 
-- FOCUS: Risk Representation, Soldier Commentary, Fort Hood Data Input
-- Write script that returns deficit/requirement ratios for all installation services (62).
-
-
-## Aug 8-12 (MAJ Boncich out of office):
-- For 'Methodology' page
-- For 'Raw Data' page
-- For 'Demographic Insights' page
+## Aug 8-16:
+### In RStudio/Python
+1. Created 'Methodology' page with multiple download data options, information on both 'Readiness Impact' and 'Financials', and the matrices/scripts used to format the ePROBE data/questionnaire data.
+2. Created 'Raw Data' page with dynamic dataframe to look at financial data (deficit-requirement ratios, deficits, funding, requirements) for all 71 services and filter by largest/smallest/specific interests.
+3. Created 'Demographics' page with 2 dynamic plots; first, a plot that allows you to look at the average scoring of services across all four fort locations (and compare to the overall average) and second, a plot that allows you to explore any 1 of 7 demographic groups to gain insights on specific services (Rank, Living On/Off Post, Gender, Race, Age, Number of Dependents, Enlisted vs. Officers).
+4. Worked on 'Key Insights' page, but did not have enough time to complete. Key insights would have shown: highest risk services (basically a zoomed-in version of the Risk Assessment plot), bar plots of deficits and deficit-requirement ratios for highest risk services, and bar plots of the under-funded services and over-funded services for each year (which will allow for a discussion of the reallocation of resources).
