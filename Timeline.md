@@ -78,7 +78,9 @@ Received Python 3.4 and R/Rstudio on July 8th.
 8. Added 'Comparison of Funding and Requirements' page, which allows the user to see the rankings of services for a given year in a single plot for funding, requirements, and funding deltas. Annotation arrows allow for easy understanding of the year and where the service falls on the plot of all 71 services. 
 
 ## Aug 17:
-### Final ARB Presentation of the Installation Readiness Analysis (IRA) Project to the Technical Director of the Center for Army Analysis and affiliated company.
+### Presentation to CAA Leadership
+#### Final Administrative Review Board (FARB) Presentation of the Installation Readiness Analysis (IRA) Project to the Technical Director of the Center for Army Analysis and affiliated company.
 
 ## Aug 23:
-### Presentation of Installation Readiness Analysis (IRA) Project to the Sponsor at the Pentagon.
+### Presentation to Sponsor at Pentagon
+#### Presentation of Installation Readiness Analysis (IRA) Project to the Principal Deputy Assistant Secretary of the Army for Installations, Energy & Environment (DASA-IE&E) at the Pentagon.
