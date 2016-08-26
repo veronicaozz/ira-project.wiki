@@ -32,3 +32,4 @@ We primarily used the alphanumeric matrix throughout our Excel work and the crit
 - Quality of data received from organizations.
 - Not all questions were answered.
 - Possibility for bias within responses.
+- Collected at specific times and locations (possibility for misrepresentation of optempo and other locations).
