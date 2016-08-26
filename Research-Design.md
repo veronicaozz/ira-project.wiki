@@ -22,6 +22,8 @@ We primarily used the alphanumeric matrix throughout our Excel work and the crit
 
 In the R Shiny application, however, the alpha matrix used was condensed, or rather, converted to a score matrix ranging from 2 (lowest impact on readiness) to 10 (highest impact on readiness) for all responses. Interruptibility and replaceability were given equal weight in determining impact on readiness. The aforementioned scores were averaged across all 119 respondents to provide an overall ranking for the seventy-one ISSs and to determine each service's level of impact on readiness. While the alpha-numeric values allowed for better understanding of the distribution of responses, it was decided that the values may be confusing if not converted to a numeric scale to calculate averages.
 
+Ranges for the four levels of impact to readiness (high, moderately high, moderate, low) were calculated by breaking up the overall range of averages (from minimum score to maximum score) into four equal quadrants. Analysis of services was conducted primarily on services with high level of impact to readiness and low level of impact to readiness to identify  both critical, under-funded services and non-critical, over-funded services.
+
 ### Assumptions Made:
 *With regards to collected survey data.*
 - U.S. Army unit leader interviews are representative of intent.
