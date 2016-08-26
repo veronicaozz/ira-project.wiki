@@ -20,6 +20,8 @@ We primarily used the alphanumeric matrix throughout our Excel work and the crit
 
 > We believe this alpha matrix gives a fair distribution of the risk severity levels, with critical and low levels having the same number of values (4) and any response with a response of 1 retaining at least a significant level of risk severity.
 
+In the R Shiny application, however, the alpha matrix used was condensed, or rather, converted to a score matrix ranging from 2 (lowest impact on readiness) to 10 (highest impact on readiness) for all responses. Interruptibility and replaceability were given equal weight in determining impact on readiness. The aforementioned scores were averaged across all 119 respondents to provide an overall ranking for the seventy-one ISSs and to determine each service's level of impact on readiness. While the alpha-numeric values allowed for better understanding of the distribution of responses, it was decided that the values may be confusing if not converted to a numeric scale to calculate averages.
+
 ### Assumptions Made:
 *With regards to collected survey data.*
 - U.S. Army unit leader interviews are representative of intent.
