@@ -33,3 +33,5 @@ Look at distribution of rating responses for each respondent for each fort.
 List the most important and functional / important but broken / least important services in written commentary from each respondent’s survey. 
 - Use as support for non-funded services.
 - Create frequency graph for which services are mentioned in any of the categories.
+
+-- Not all aspects of analysis are available on this page. App includes funding and level of impact to readiness analysis separate from topics discussed above. --
