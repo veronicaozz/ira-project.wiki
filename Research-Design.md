@@ -1,4 +1,5 @@
 ## Methodology
+### Questionnaire Data (Level of Impact to Readiness Analysis)
 
 Data collected upon traveling to four fort locations to collect data from U.S. Army senior leaders on how various installation services impact and enable unit readiness. Visited Fort Bragg (127th Engineer Battalion), Fort Eustis (597th Transportation BDE), Fort Campbell (1-187 Infantry Battalion), and Fort Hood (2nd Armored Brigade Combat Team & 3rd Cavalry Regiment). At each location, enlisted and non-enlisted officers were gathered in a classroom setting before introducing a survey.
 
@@ -6,7 +7,7 @@ Data was acquired by means of a comprehensive survey that listed seventy-one ind
 
 Interruptibility and replaceability given equal initial weight in determining the overall rank of the service. To minimize subjectivity in scoring and the resulting impact to the data quality, each survey was prefaced with a cover sheet detailing the meanings of the 5-point scale with relation both to interruptibility and replaceability (Appendix 1.2). ISS rankings were assessed based on the Installation Service Dependency Index (ISDI), which categorizes four levels of funding priority. 
 
-## Score Assignment
+### Score Assignment
 
 Ratings for interruptibility and and replaceability were assigned to two matrices: a 5x5 alphanumeric matrix with unique alpha-numeric values in each of the cells (Appendix 1.3), and a 5x5 criticality score matrix whose values ranged from 2 (a score of 5,5 -- the lowest possible criticality rating for a service) to 10 (a score of 1,1 -- the highest possible criticality rating for a service) (Appendix 1.4). 
 
@@ -24,16 +25,25 @@ In the R Shiny application, however, the alpha matrix used was condensed, or rat
 
 Ranges for the four levels of impact to readiness (high, moderately high, moderate, low) were calculated by breaking up the overall range of averages (from minimum score to maximum score) into four equal quadrants. Analysis of services was conducted primarily on services with high level of impact to readiness and low level of impact to readiness to identify  both critical, under-funded services and non-critical, over-funded services.
 
-### Assumptions Made:
+#### Assumptions Made:
 *With regards to collected survey data.*
 - U.S. Army unit leader interviews are representative of intent.
 - Assuming supportive participation and usage of scoring guidelines with data call.
 - Data collection from unit leader interviews will be completed within the necessary timeline to inform development of Courses of Action (COAs)/recommendations.
 - Sufficient cross-walk can be conducted to establish a linked hierarchy of ISS-Reporting Organization Code (ROC)-Army Program Element (APE)-Military Decision Package (MDEP).
 
-### Limitations:
+#### Limitations:
 *With regards to collected survey data.*
 - Quality of data received from organizations.
 - Not all questions were answered.
 - Possibility for bias within responses.
 - Collected at specific times and locations (possibility for misrepresentation of optempo and other locations).
+
+### ePROBE Financial Data (Funding Analysis)
+Financial data was obtained from the Army PROBE database for fiscal years 2010 through 2021. In creating a unique ID for every entry of financial data from the Installation Program Evaluation Group (II PEG), a crosswalk was established between Army Program Elements (APE) in the II PEG and their corresponding ISS; this enabled linkages to past and future requirements/funding for 65 of the 71 ISS. The full crosswalk is available for download through the app under the 'Methodology' tab.
+
+ISSs 903-906, 803, and 308 could not be matched to APE financial data. The 16 services with shared APEs (102-105, 115-116, 118, 253-254, 300, 302, 309, 504, 512, 901-902) were analyzed conservatively by distributing requirements/funding across ISSs respectively.
+
+The ePROBE data pull yielded service details (APE, Management Decision Package or MDEP, ISS) as well as both actual funding received by the service and the service's required funding; using Python, a script was developed to calculate a third column of information giving the funding delta, which is the difference between between actual funding received by ISSs (henceforth referred to as 'funding') and required funding (henceforth referred to as 'requirement'). A negative funding delta, or deficit, means that the service is under-funded while a positive funding delta means that the service was over-funded within that fiscal year. Funding deltas of value 0 indicate that the requirement was met.
+
+Because not all funding and requirements were provided for ISSs, assumptions regarding the true funding delta were made in analysis using a table for six F/R (funding-requirement) scenarios. For example, in cases where funding is positive and the requirement is 0, the funding delta is assumed to be 0, or met. Each ISS's calculated funding, requirement, and delta data for each fiscal year is available for download through the app under the 'Raw Data' tab.
