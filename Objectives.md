@@ -18,7 +18,7 @@ Provide ASA-IE&E with an analytical overview of the direct and indirect linkages
 Ultimately, link service criticality level to service funding to develop insights on where to divest in low priority services and invest in critical services during future POM planning. This can be achieved through a comparison of II PEG funding/requirements to assess high/low priority installation services that support unit readiness which have been under-funded in the past.
 
 ### Programming Aspects:
-1. Develop an effective and comprehensive R Shiny app to display data-related insights (in particular, funding/criticality comparisons) both for future reference and as a way to interact with the data with specific intent. Usage of R libraries *plotly, shinydashboard, ggplot2, rsconnect, scales, data.table, dplyr, flexdashboard*.
+1. Develop an effective and comprehensive R Shiny app to display data-related insights (in particular, funding/criticality comparisons) both for future reference and as a way to interact with the data with specific intent. Usage of R libraries *shiny, plotly, shinydashboard, ggplot2, rsconnect, scales, data.table, dplyr, flexdashboard*.
 2. Use Python (*matplotlib, numpy, pandas*) to manipulate csv file and for data visualization -- to create both dynamic and static graphs for presentation.
 3. Manage both financial and survey data in Excel to: 
     - compile survey results
